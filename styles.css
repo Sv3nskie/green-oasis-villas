@@ -532,10 +532,11 @@ section[id], header[id] { scroll-margin-top: 60px; }
   gap: 56px clamp(40px, 7vw, 112px);
   align-items: center;
 }
-.story-photos { position: relative; padding: 0 18% 18% 0; }
+.story-photos { position: relative; padding: 0 26% 16% 0; }
+.story-portrait { display: block; width: 100%; object-fit: cover; object-position: center 20%; border-radius: 4px; }
 .story-inset {
   position: absolute; right: 0; bottom: 0;
-  width: 46%; aspect-ratio: 3 / 4; object-fit: cover;
+  width: 40%; aspect-ratio: 3 / 4; object-fit: cover;
   border-radius: 4px; border: 8px solid var(--ivory);
 }
 .story-title { max-width: 16ch; }
