@@ -12,23 +12,29 @@
 
   // ---------- Content ----------
   var PHOTOS = [
-    { src: 'assets/hd/deck.jpg', c: 1, r: 3, cat: 'out', alt: { nl: 'Houten terras en centrale keuken aan het zwembad', en: 'Teak deck and central kitchen by the pool', id: 'Dek kayu dan dapur bersama di tepi kolam' } },
-    { src: 'assets/hd/villa-day.jpg', c: 1, r: 3, cat: 'out', alt: { nl: 'Villa met bougainville en zwembad', en: 'Villa with bougainvillea and pool', id: 'Vila dengan bugenvil dan kolam renang' } },
-    { src: 'assets/hd/living.jpg', c: 1, r: 2, cat: 'in', alt: { nl: 'Lichte woonkamer met houten nokplafond', en: 'Bright living room under a timber ceiling', id: 'Ruang tamu terang dengan plafon kayu' } },
-    { src: 'assets/hd/pool-night.jpg', c: 2, r: 2, cat: 'eve', alt: { nl: 'Verlicht zwembad in de avond', en: 'The pool lit up at night', id: 'Kolam renang di malam hari' } },
-    { src: 'assets/hd/bedroom.jpg', c: 1, r: 2, cat: 'in', alt: { nl: 'Slaapkamer met tuinzicht', en: 'Bedroom opening onto the garden', id: 'Kamar tidur menghadap taman' } },
-    { src: 'assets/hd/orchid.jpg', c: 1, r: 2, cat: 'in', alt: { nl: 'Koffie- en theehoek met zicht op het zwembad', en: 'Coffee & tea corner with pool view', id: 'Sudut kopi & teh dengan pemandangan kolam' } },
-    { src: 'assets/hd/lounge.jpg', c: 1, r: 3, cat: 'eve', alt: { nl: 'Panoramaterras op de bovenverdieping', en: 'Upper-floor panorama terrace', id: 'Teras panorama di lantai atas' } },
-    { src: 'assets/hd/bathroom.jpg', c: 1, r: 2, cat: 'in', alt: { nl: 'Badkamer met daglicht en terrazzo', en: 'Daylit terrazzo bathroom', id: 'Kamar mandi terrazzo yang terang' } },
-    { src: 'assets/hd/bar.jpg', c: 1, r: 2, cat: 'in', alt: { nl: 'Minibar en glaswerk', en: 'Mini bar and glassware', id: 'Mini bar dan gelas' } },
-    { src: 'assets/hd/garden-night.jpg', c: 1, r: 2, cat: 'eve', alt: { nl: 'Tropische tuin met stapstenen', en: 'Tropical garden with stepping stones', id: 'Taman tropis dengan batu pijakan' } },
-    { src: 'assets/hd/pool-blue.jpg', c: 1, r: 2, cat: 'eve', alt: { nl: 'Zwembad en villa bij avond', en: 'Pool and villa after dark', id: 'Kolam dan vila di malam hari' } },
-    { src: 'assets/hd/balcony.jpg', c: 1, r: 2, cat: 'eve', alt: { nl: 'Loungeterras bij avondlicht', en: 'Lounge terrace in evening light', id: 'Teras santai di sore hari' } }
+    { src: 'assets/hd/pool-villa-day.jpg', c: 2, r: 2, cat: 'out', alt: { nl: 'Villa en privézwembad overdag', en: 'Villa and private pool by day', id: 'Vila dan kolam renang pribadi di siang hari' } },
+    { src: 'assets/hd/bedroom.jpg', c: 1, r: 2, cat: 'in', alt: { nl: 'Slaapkamer met zicht op het zwembad', en: 'Bedroom opening onto the pool', id: 'Kamar tidur menghadap kolam' } },
+    { src: 'assets/hd/breakfast-float.jpg', c: 1, r: 3, cat: 'out', alt: { nl: 'Floating breakfast in het zwembad', en: 'Floating breakfast in the pool', id: 'Floating breakfast di kolam' } },
+    { src: 'assets/hd/living.jpg', c: 1, r: 2, cat: 'in', alt: { nl: 'Lichte woonkamer met panoramaraam', en: 'Bright living room with panorama window', id: 'Ruang tamu terang dengan jendela panorama' } },
+    { src: 'assets/hd/pool-dusk.jpg', c: 2, r: 2, cat: 'eve', alt: { nl: 'Verlicht zwembad bij zonsondergang', en: 'The pool lit up at dusk', id: 'Kolam renang saat senja' } },
+    { src: 'assets/hd/rooftop.jpg', c: 1, r: 2, cat: 'out', alt: { nl: 'Dakterras met uitzicht op de rijstvelden', en: 'Rooftop terrace over the rice fields', id: 'Teras atap dengan pemandangan sawah' } },
+    { src: 'assets/hd/bathroom.jpg', c: 1, r: 2, cat: 'in', alt: { nl: 'Badkamer met terrazzo wastafel', en: 'Bathroom with terrazzo basin', id: 'Kamar mandi dengan wastafel terrazzo' } },
+    { src: 'assets/hd/pool-deck-day.jpg', c: 1, r: 2, cat: 'out', alt: { nl: 'Houten terras aan het zwembad', en: 'Teak deck by the pool', id: 'Dek kayu di tepi kolam' } },
+    { src: 'assets/hd/hosts.jpg', c: 1, r: 3, cat: 'out', alt: { nl: 'Pak Jan & Ibu Maria, uw gastheer en gastvrouw', en: 'Pak Jan & Ibu Maria, your hosts', id: 'Pak Jan & Ibu Maria, tuan rumah Anda' } },
+    { src: 'assets/hd/bedroom-3.jpg', c: 1, r: 2, cat: 'in', alt: { nl: 'Slaapkamer met uitzicht op de heuvels', en: 'Bedroom with a view of the hills', id: 'Kamar tidur dengan pemandangan bukit' } },
+    { src: 'assets/hd/front-terrace.jpg', c: 1, r: 2, cat: 'in', alt: { nl: 'Voorterras met wenteltrap', en: 'Front terrace with spiral stair', id: 'Teras depan dengan tangga spiral' } },
+    { src: 'assets/hd/balcony.jpg', c: 1, r: 2, cat: 'eve', alt: { nl: 'Loungeterras bij avondlicht', en: 'Lounge terrace in evening light', id: 'Teras santai di sore hari' } },
+    { src: 'assets/hd/bar.jpg', c: 1, r: 2, cat: 'in', alt: { nl: 'Keuken en bar', en: 'Kitchen and bar', id: 'Dapur dan bar' } },
+    { src: 'assets/hd/breakfast.jpg', c: 1, r: 2, cat: 'in', alt: { nl: 'Ontbijt op de kamer', en: 'Breakfast in your room', id: 'Sarapan di kamar' } },
+    { src: 'assets/hd/pool-night.jpg', c: 2, r: 2, cat: 'eve', alt: { nl: 'Zwembad en buitenkeuken bij nacht', en: 'Pool and outdoor kitchen at night', id: 'Kolam dan dapur luar di malam hari' } },
+    { src: 'assets/hd/bedroom-2.jpg', c: 1, r: 2, cat: 'in', alt: { nl: 'Slaapkamer met sfeerverlichting', en: 'Bedroom in warm evening light', id: 'Kamar tidur dengan pencahayaan hangat' } },
+    { src: 'assets/hd/villa-garden.jpg', c: 1, r: 2, cat: 'out', alt: { nl: 'Tropische tuin rond het zwembad', en: 'Tropical garden around the pool', id: 'Taman tropis di sekitar kolam' } },
+    { src: 'assets/hd/villa-entrance.jpg', c: 1, r: 2, cat: 'eve', alt: { nl: 'Verlichte villa bij avond', en: 'The villa lit up at night', id: 'Vila bercahaya di malam hari' } }
   ];
   var CATS = ['all', 'in', 'out', 'eve'];
 
   var AMENITIES = [
-    { title: { nl: 'Ochtend', en: 'Mornings', id: 'Pagi hari' }, img: 'assets/hd/orchid.jpg', items: [
+    { title: { nl: 'Ochtend', en: 'Mornings', id: 'Pagi hari' }, img: 'assets/hd/breakfast-float.jpg', items: [
       ['coffee', 'Ontbijt inbegrepen', 'Breakfast included', 'Sarapan termasuk'],
       ['bowl-food', 'Floating breakfast in het zwembad', 'Floating breakfast in the pool', 'Floating breakfast di kolam'],
       ['orange-slice', 'Welkomstdrankje', 'Welcome drink', 'Minuman selamat datang'],
@@ -40,13 +46,13 @@
       ['wine', 'Minibar', 'Mini bar', 'Mini bar'],
       ['coffee-bean', 'Waterkoker', 'Water kettle', 'Ketel listrik']
     ] },
-    { title: { nl: 'Buiten', en: 'Outdoors', id: 'Luar ruang' }, img: 'assets/hd/deck.jpg', items: [
+    { title: { nl: 'Buiten', en: 'Outdoors', id: 'Luar ruang' }, img: 'assets/hd/pool-side.jpg', items: [
       ['swimming-pool', 'Privézwembad', 'Private swimming pool', 'Kolam renang pribadi'],
       ['plant', 'Weelderige tropische tuin', 'Lush tropical garden', 'Taman tropis yang rimbun'],
       ['cooking-pot', 'Centrale keuken', 'Central kitchen', 'Dapur bersama'],
       ['bicycle', 'Gratis fietsen', 'Free bicycles', 'Sepeda gratis']
     ] },
-    { title: { nl: 'Service', en: 'Service', id: 'Layanan' }, img: 'assets/hd/lounge.jpg', items: [
+    { title: { nl: 'Service', en: 'Service', id: 'Layanan' }, img: 'assets/hd/hosts-tea.jpg', items: [
       ['airplane-landing', 'Chauffeur voor vliegveld-shuttle', 'Driver for airport shuttle', 'Sopir antar-jemput bandara'],
       ['steering-wheel', 'Chauffeur voor uitstapjes', 'Driver for day trips', 'Sopir untuk wisata'],
       ['bed', 'Extra bed (op aanvraag)', 'Extra bed (on request)', 'Extra bed (berbayar)']
@@ -54,10 +60,10 @@
   ];
 
   var SLIDES = [
-    { src: 'assets/hd/pool-day.jpg', pos: 'center 62%', cap: { nl: 'Het privézwembad', en: 'The private pool', id: 'Kolam renang pribadi' } },
-    { src: 'assets/hd/villa-day.jpg', pos: 'center 45%', cap: { nl: 'Villa & tuin', en: 'Villa & garden', id: 'Vila & taman' } },
-    { src: 'assets/hd/deck.jpg', pos: 'center 70%', cap: { nl: 'Terras en centrale keuken', en: 'Deck and central kitchen', id: 'Dek dan dapur bersama' } },
-    { src: 'assets/hd/pool-night.jpg', pos: 'center 60%', cap: { nl: 'Zwembad bij avond', en: 'The pool at night', id: 'Kolam di malam hari' } }
+    { src: 'assets/hd/pool-villa-day.jpg', pos: 'center 55%', cap: { nl: 'Het privézwembad', en: 'The private pool', id: 'Kolam renang pribadi' } },
+    { src: 'assets/hd/villa-garden.jpg', pos: 'center 60%', cap: { nl: 'Villa & tuin', en: 'Villa & garden', id: 'Vila & taman' } },
+    { src: 'assets/hd/pool-deck-day.jpg', pos: 'center 55%', cap: { nl: 'Terras en centrale keuken', en: 'Deck and central kitchen', id: 'Dek dan dapur bersama' } },
+    { src: 'assets/hd/pool-dusk.jpg', pos: 'center 50%', cap: { nl: 'Zwembad bij avond', en: 'The pool at night', id: 'Kolam di malam hari' } }
   ];
 
   var TRIP_ICONS = ['sun-horizon', 'van', 'waves', 'bicycle', 'storefront', 'basket'];
